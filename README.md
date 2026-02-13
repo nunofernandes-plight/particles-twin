@@ -1,4 +1,4 @@
-# Collider Platform - Particle Collision Visualization & Analysis
+# Particles Twin - Particle Collision Visualization & Analysis
 
 A digital twin platform for visualizing and analyzing particle collision events, similar to real-world colliders like the LHC.
 
